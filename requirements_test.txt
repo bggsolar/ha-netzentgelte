@@ -1,4 +1,4 @@
-pytest-homeassistant-custom-component==0.13.372
+pytest-homeassistant-custom-component==0.13.375
 pypdf>=6.21.4
 ruff
 # habluetooth 10 entfernt recover_adapter, das die Test-Fixtures von 0.13.372 patchen
